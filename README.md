@@ -46,3 +46,5 @@ panel). See `CLAUDE.md` and `TODO.md`.
 Apache-2.0 (`LICENSE`). The protocol is ported from
 [bosch-alarm-mode2](https://github.com/mag1024/bosch-alarm-mode2) 0.4.11 by
 Michael Grigoriev and contributors (MIT): see `THIRD_PARTY_NOTICES.md`.
+
+Bosch and its logo are trademarks of Robert Bosch GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by Robert Bosch GmbH.

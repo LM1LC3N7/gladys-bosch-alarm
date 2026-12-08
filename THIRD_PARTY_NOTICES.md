@@ -59,3 +59,5 @@ after 60 s without a request and a watchdog; the event log, the history,
 the doors, the instant arming types and the panel date are not ported; the
 faults read every minute instead of after each event; a command never
 written after its deadline, its option read again right before the write.
+
+Bosch and its logo are trademarks of Robert Bosch GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by Robert Bosch GmbH.

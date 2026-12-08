@@ -178,3 +178,5 @@ Everything stays on your network: the integration talks to the panel only.
 
 Apache-2.0. Protocol logic ported from bosch-alarm-mode2 0.4.11 (MIT,
 Michael Grigoriev): see `THIRD_PARTY_NOTICES.md`.
+
+Bosch and its logo are trademarks of Robert Bosch GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by Robert Bosch GmbH.

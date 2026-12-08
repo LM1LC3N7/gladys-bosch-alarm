@@ -166,6 +166,7 @@ up to date at the end of every milestone.
   no end-to-end test in a container; the store validator
   (`npx github:GladysAssistant/integration-store .`) cannot be run from the
   agent session; never run against a real panel.
+- 2026-12-08 — Logo: permitted; no clause against nominative use on https://www.bosch-homecomfort.com/global/en/legal-notes/ (trademarks are Robert Bosch GmbH property, read there); logo from the site header https://media.boschbuildingtechnologies.com/fs/media/pb/images/bosch_logo_res_260x85.webp (converted to PNG). Holder read on the legal notes.
 
 ## Decisions after review 1 (2026-10-20)
 

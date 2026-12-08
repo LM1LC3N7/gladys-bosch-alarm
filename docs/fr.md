@@ -190,3 +190,5 @@ Tout reste sur votre réseau : l'intégration ne parle qu'à la centrale.
 
 Apache-2.0. Logique de protocole portée de bosch-alarm-mode2 0.4.11 (MIT,
 Michael Grigoriev) : voir `THIRD_PARTY_NOTICES.md`.
+
+Bosch et son logo sont des marques de Robert Bosch GmbH. Cette intégration est non officielle, sans lien avec Robert Bosch GmbH ni approuvée par Robert Bosch GmbH.
